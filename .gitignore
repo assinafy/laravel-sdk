@@ -1,0 +1,15 @@
+/vendor/
+composer.lock
+.phpunit.cache
+.phpunit.result.cache
+.env
+.env.*
+.DS_Store
+
+# Local agent and editor state
+/.claude/
+/AGENTS.md
+/CLAUDE.md
+
+# Local live checks
+/live/

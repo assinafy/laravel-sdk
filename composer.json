@@ -1,0 +1,78 @@
+{
+    "name": "assinafy/laravel-sdk",
+    "description": "Laravel SDK for the Assinafy digital signature API: client, facade, signed webhooks and OAuth connections",
+    "homepage": "https://www.assinafy.com.br",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "assinafy",
+        "laravel",
+        "digital-signature",
+        "e-signature",
+        "sdk",
+        "oauth2",
+        "webhooks"
+    ],
+    "authors": [
+        {
+            "name": "Assinafy SDK Contributors"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "assinafy/php-sdk": "^3.7.1",
+        "guzzlehttp/guzzle": "^7.19.1 || ^8.8.1",
+        "laravel/framework": "^12.0 || ^13.0"
+    },
+    "require-dev": {
+        "larastan/larastan": "^3.16",
+        "laravel/pint": "^1.33",
+        "orchestra/testbench": "^10.15 || ^11.5",
+        "phpunit/phpunit": "^11.5.50 || ^12.5.8 || ^13.0",
+        "squizlabs/php_codesniffer": "^3.13.6 || ^4.0.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "Assinafy\\Laravel\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Assinafy\\Laravel\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Assinafy\\Laravel\\AssinafyServiceProvider"
+            ],
+            "aliases": {
+                "Assinafy": "Assinafy\\Laravel\\Facades\\Assinafy"
+            }
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "phpstan": "phpstan analyse --no-progress --memory-limit=1G",
+        "lint": "pint --test",
+        "phpcs": "phpcs",
+        "fix": [
+            "pint",
+            "phpcbf"
+        ],
+        "audit:dependencies": "@composer audit --format=plain --abandoned=fail",
+        "check": [
+            "@composer validate --strict --no-check-lock",
+            "@lint",
+            "@phpcs",
+            "@phpstan",
+            "@test",
+            "@audit:dependencies"
+        ]
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "config": {
+        "sort-packages": true
+    }
+}
