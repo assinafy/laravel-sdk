@@ -2,7 +2,8 @@
 
 *Português · [Read in English](README.en.md)*
 
-Pacote Laravel para a [API Assinafy v1](https://api.assinafy.com.br/v1/docs), construído sobre o
+Pacote Laravel para assinatura eletrônica com a [Assinafy](https://www.assinafy.com.br). Usa a
+[API Assinafy v1](https://api.assinafy.com.br/v1/docs) e é construído sobre o
 [`assinafy/php-sdk`](https://github.com/assinafy/php-sdk). Acrescenta cliente e facade configurados,
 suporte a `Http::fake()`, envio de arquivos da requisição e dos discos de storage, uma rota de webhook
 que verifica assinaturas e conexões OAuth com tokens criptografados e renovados automaticamente.

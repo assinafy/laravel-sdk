@@ -2,7 +2,8 @@
 
 *[Leia em português](README.md) · English*
 
-Laravel package for the [Assinafy v1 API](https://api.assinafy.com.br/v1/docs), built on
+Laravel package for [Assinafy](https://www.assinafy.com.br) electronic signatures. It uses the
+[Assinafy v1 API](https://api.assinafy.com.br/v1/docs) and is built on
 [`assinafy/php-sdk`](https://github.com/assinafy/php-sdk). It adds a configured client and facade,
 `Http::fake()` support, uploads from requests and storage disks, a webhook route that verifies
 signatures, and OAuth connections with encrypted, self-renewing tokens.
